@@ -1,0 +1,140 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+}
+
+.clear{
+    clear: both;
+}
+
+.logo img{
+    width: 250px;
+    height: 200px;
+    padding: 15px;
+}
+
+.head{
+    width: 100%;
+    height: 20%;
+    background-color: #980B19;
+    margin-bottom: 30px;
+}
+
+.head nav{
+    float: right;
+}
+
+.head nav ul{
+    list-style: none;
+
+}
+
+.head nav ul li{
+    float: left;
+    font-size: 25px;
+    padding: 0 20px;
+}
+
+.head nav ul li a{
+    text-decoration: none;
+    color: black;
+    text-align: center;
+}
+
+/**inicio da pagina 1**/
+
+.titulo{
+    width: 70%;
+    height: 30px;
+    background-color: white;
+    margin: 0 auto;
+    margin-bottom: 80px;
+
+}
+
+.titulo h1{
+    color: black;
+    text-align: center;
+    text-transform: uppercase;
+    padding: 20px;
+    border: 3px solid #7E1111;
+    border-radius: 20px;
+}
+
+.corpo{
+    margin: 0 auto;
+    width: 70%;
+    height: auto;
+    border: 2px solid #7E1111;
+    border-radius: 20px;
+    margin-top: 20px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.corpo h2{
+    text-align: center;
+}
+
+.corpo p{
+    font-size: 16px;
+}
+
+.corpo img{
+    width: 700px;
+    height: 500px;
+}
+.footer1{
+    margin-top: 180px;
+}
+
+/**fim da pagina 1**/
+
+/**inicio da pagina 2**/
+
+
+
+.corpo2{
+    margin: 0 auto;
+    width: 70%;
+    height: auto;
+    border: 2px solid #7E1111;
+    border-radius: 20px;
+    margin-top: 20px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+footer{
+    margin-top: 50px;
+    background-color: #7E1111;
+    text-align: center;
+    height: 10%;
+    font-size: 14px;
+}
+
+/**Fim da pagina 2**/
+
+/**Inicio da pagina 3**/
+
+.corpo3{
+    margin: 0 auto;
+    width: 70%;
+    height: auto;
+    border: 2px solid #7E1111;
+    border-radius: 20px;
+    margin-top: 20px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.corpo3 iframe{
+    text-align: center;
+}
+
+/**Fim da pagina 3**/
